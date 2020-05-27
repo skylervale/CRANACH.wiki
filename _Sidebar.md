@@ -1,0 +1,22 @@
+### Konzept
+* [Einführung](https://github.com/BenPag/cranach/wiki/Einf%C3%BChrung)
+* [Stakeholder](https://github.com/BenPag/cranach/wiki/Stakeholder)
+* [Anforderungen](https://github.com/BenPag/cranach/wiki/Anforderungen)
+* [Struktur & Design](https://github.com/BenPag/cranach/wiki/Struktur-&-Design) 
+* [Architektur & Technologie-Stack](https://github.com/BenPag/cranach/wiki/Architektur-&-Technologie-Stack)
+* [Fazit / Ausblick](https://github.com/BenPag/cranach/wiki/Fazit)
+
+### Anhang
+* [Brainstorming](https://github.com/BenPag/cranach/wiki/Brainstorming)
+* [Business Design Workshop](https://github.com/BenPag/cranach/wiki/Business-Design-Workshop)
+* [Vollständige Stakeholder](https://github.com/BenPag/cranach/wiki/Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
+* [Anforderungen](https://github.com/BenPag/cranach/wiki/Auflistung-der-optionalen-Anforderungen)
+* [Interviewleitfaden](https://github.com/BenPag/cranach/wiki/Interviewleitfaden)
+* [Interviews](https://github.com/BenPag/cranach/wiki/Interviews)
+* [Design Sprint](https://github.com/BenPag/cranach/wiki/Design-Sprint)
+* [User Test Leitfaden](https://github.com/BenPag/cranach/wiki/User-Test-Leitfaden)
+* [User Test](https://github.com/BenPag/cranach/wiki/User-Test)
+* [Datenstrukturen der CDA API](https://github.com/BenPag/cranach/wiki/Datenstrukturen-der-CDA-API)
+* [Wichtige Attribute](https://github.com/BenPag/cranach/wiki/Wichtige-Attribute)
+* [Filter & Suche](https://github.com/BenPag/cranach/wiki/Filter-&-Suche)
+* [Weitere Funktionen & Anreicherungen](https://github.com/BenPag/cranach/wiki/Weitere-Funktionen-&-Anreicherungen)
