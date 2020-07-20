@@ -23,4 +23,4 @@
 * [Filter & Suche](Filter-&-Suche)
 * [Weitere Funktionen & Anreicherungen](Weitere-Funktionen-&-Anreicherungen)
 
-## Projekt II - Entwicklung
+## Projekt II : Entwicklung
