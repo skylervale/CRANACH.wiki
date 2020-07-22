@@ -31,6 +31,8 @@
 * [Projektziel](Projektziel)
 
 ### Entwicklungsprozess
+* [Technologien Recherche](Technologien-Recherche)
+
 
 ### Frontend Entwicklung
 
