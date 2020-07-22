@@ -29,3 +29,10 @@
 * [Projektbeschreibung](Projektbeschreibung)
 * [Aktuelle Stand](Aktuelle-Stand)
 * [Projektziel](Projektziel)
+
+### Entwicklungsprozess
+
+### Frontend Entwicklung
+
+### Backend Entwicklung
+
