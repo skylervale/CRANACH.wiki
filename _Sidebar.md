@@ -26,6 +26,6 @@
 ## Projekt II : Entwicklung
 
 ### Einführung
-* [Projektbeschreibung](P2-Projektbeschreibung)
-* [Aktuelle Stand](P2-Aktuelle-Stand)
-* [Projektziel](P2-Projektziel)
+* [Projektbeschreibung](Projektbeschreibung)
+* [Aktuelle Stand](Aktuelle-Stand)
+* [Projektziel](Projektziel)
