@@ -25,11 +25,6 @@
 
 ## Projekt II : Entwicklung
 
-### Einführung
-* [Projektbeschreibung](Projektbeschreibung)
-* [Aktuelle Stand](Aktuelle-Stand)
-* [Projektziel](Projektziel)
-
 ### Entwicklungsprozess
 * [Technologien Recherche](Technologien-Recherche)
 
