@@ -8,11 +8,12 @@ Wir werden drei sehr beliebte und am meisten gewünschte Frameworks für das Jah
 
 ### Überblick über die Frameworks
 
-**[React](https://reactjs.org/)** ist eine Open-Source JavaScript-Bibliothek, die 2013 von Facebook erstellt wurde und React intern nutzt. React wird von großen Unternehmen wie Facebook, Twitter, Whatsapp, Instagram, Microsoft, Slack, Asana, Airbnb und anderen genutzt.
-
 **[Angular](https://angular.io/)** wurde 2010 von Google entwickelt. Es ist ein Open-Source-JavaScript-Framework, das in erster Linie für die Entwicklung von Single-Page-Anwendungen konzipiert wurde. Das Hauptziel von Angular ist es, die Zahl der basierten Browser-Anwendungen zu erhöhen sowie das Testen und die Entwicklung zu vereinfachen. Im Jahr 2016 veröffentlichte Google Angular2. Angular wird von Organisationen wie The Guardian und Weather.com verwendet.
 
+**[React](https://reactjs.org/)** ist eine Open-Source JavaScript-Bibliothek, die 2013 von Facebook erstellt wurde und React intern nutzt. React wird von großen Unternehmen wie Facebook, Twitter, Whatsapp, Instagram, Microsoft, Slack, Asana, Airbnb und anderen genutzt.
+
 **[Vue](https://vuejs.org/)** (oder Vue JS ) ist ein Open-Source-JavaScript-Framework zur Erstellung von Benutzeroberflächen, das 2014 von einem ehemaligen Google-Mitarbeiter Evan You veröffentlicht wurde. In den letzten drei Jahren hat Vue an Popularität gewonnen, und die Gemeinschaft der Unterstützer wächst weiter. Vue wird von bekannten Unternehmen wie Facebook, Alibaba, Netflix, Xiaomi, GitLab genutzt.
+
 
 ### Popularität im Jahr 2020
 
@@ -24,9 +25,34 @@ Um eine bessere Meinung darüber zu haben, was wir in unserer Frontend-Entwicklu
 Laut den Ergebnissen der Stack Overflow Developer Survey 2019 ist React bei den Entwicklern am beliebtesten (74,5%), gefolgt von Vue.js (73,6) und erst danach Angular.js (57,6%).
 
 
-### Anzahl der Downloads pro Monat
-
 ![](https://github.com/ramichr/CRANACH/blob/master/uploads/downloads.PNG)
 > Quelle: https://npm-stat.com/charts.html?package=react&package=vue&package=angular
 
 Die Download-Rate pro Monat (von 01.2019 bis 03.2020) ist deutlich höher als bei Angular und Vue.js. 
+
+### Lernkurve
+
+![](https://github.com/ramichr/CRANACH/blob/master/uploads/learning-curve.PNG)
+
+<br>
+
+_**Vergleichende Tabelle**_
+
+| **Technologie**|**Angular**| **React**| **Vue.js**|
+| ------ | ------ | ------ | ------ |
+| Art der Technologie | MVC Framework | JavaScript Library | MVVM framework |
+| Gründer | Google | Facebook | Ehemaliger Google-Mitarbeiter: Evan You | 
+| Geschrieben in | TypeScript | JavaScript | JavaScript | 
+| Datum | 2010 (Angular2 in 2016) | 2013 | 2014 | 
+| Popularität | Bleibt bei Entwicklern über einen langen Zeitraum hinweg beliebt | Die Beliebtesten | Schneller Anstieg der Popularität |
+| Leistung | Niedrig | Hoch | Hoch | 
+| Größe | 500KB | 100KB | 80KB | 
+| Unternehmen, die es nutzen | Guardian, Lego, Nike, Paypal, Weather.com | Facebook, WhatsApp, Netflix, Yahoo, Microsoft, Instagram, NY Times, Dropbox | Facebook, Alibaba, Netflix, Xiaomi, GitLab | 
+| Lernkurve | Eine steile Lernkurve | Einfacher als Angular, aber ständig aktualisiert | Kleine Lernkurve | 
+
+### Fazit
+
+Den Statistiken zufolge hat React in den letzten Jahren im Vergleich zu AngularJS und Vue.js eine höhere Popularität, eine bessere steilere Lernkurve und mehr Downloads. Mit diesen Ergebnissen werden wir React als unser Frontend-Framework für dieses Projekt verwenden.
+
+##  2. Backend
+
