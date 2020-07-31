@@ -18,10 +18,15 @@ Wir werden drei sehr beliebte und am meisten gewünschte Frameworks für das Jah
 
 Um eine bessere Meinung darüber zu haben, was wir in unserer Frontend-Entwicklungsphase verwenden sollten, haben wir uns das beliebteste Framework im Jahr 2020 angesehen und unsere Entscheidung auf der Grundlage von Statistiken über die Nutzung und das Herunterladen dieser Frameworks getroffen.
 
-![npm_dowloads](https://miro.medium.com/max/875/1*l-m3OnKJWEMeEEnF4b0n7Q.jpeg)
-![stackoverflow](https://miro.medium.com/max/591/0*K3TkBB9HuzP1GG9o)
+![npm_dowloads](https://github.com/ramichr/CRANACH/blob/master/uploads/loved-framworks.PNG)
+> Quelle: https://insights.stackoverflow.com/survey/2019#technology
+
+Laut den Ergebnissen der Stack Overflow Developer Survey 2019 ist React bei den Entwicklern am beliebtesten (74,5%), gefolgt von Vue.js (73,6) und erst danach Angular.js (57,6%).
+
 
 ### Anzahl der Downloads pro Monat
 
 ![](https://github.com/ramichr/CRANACH/blob/master/uploads/downloads.PNG)
-> Die Download-Rate pro Monat (von 01.2019 bis 03.2020) ist deutlich höher als bei Angular und Vue.js. 
+> Quelle: https://npm-stat.com/charts.html?package=react&package=vue&package=angular
+
+Die Download-Rate pro Monat (von 01.2019 bis 03.2020) ist deutlich höher als bei Angular und Vue.js. 
