@@ -54,3 +54,4 @@ Den Statistiken zufolge hat React in den letzten Jahren im Vergleich zu AngularJ
 
 ##  2. Backend
 
+Für das Backend haben wir entschieden, bei der Entwicklung NodeJs zu verwenden. 
