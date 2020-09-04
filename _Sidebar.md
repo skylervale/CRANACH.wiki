@@ -27,7 +27,7 @@
 
 ### Entwicklungsprozess
 * [Technologien Recherche](Technologien-Recherche)
-
+* [Aufgabenverteilung](Aufgabenverteilung)
 
 ### Frontend Entwicklung
 
