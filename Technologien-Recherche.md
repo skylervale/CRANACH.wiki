@@ -60,3 +60,6 @@ Für das Backend haben wir entschieden, bei der Entwicklung **[Node.js](https://
 * Node.js bündelt eine React-Anwendung in einer einzigen Datei zur einfachen Kompilierung unter Verwendung mehrerer Node-Module.  
 
 Außerdem, Node.js ist eine Open-Source-Programmiersprache, die auf der V8 JavaScript Engine in Google Chrome aufbaut. Da sie die JavaScript-Sprache beibehält, muss weniger Code dupliziert werden, wodurch der Entwicklungsprozess und die Entwicklungszeit reduziert werden. 
+
+##  3. Bereitstellung
+
