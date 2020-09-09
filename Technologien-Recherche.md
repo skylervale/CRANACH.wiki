@@ -54,4 +54,9 @@ Den Statistiken zufolge hat React in den letzten Jahren im Vergleich zu AngularJ
 
 ##  2. Backend
 
-Für das Backend haben wir entschieden, bei der Entwicklung NodeJs zu verwenden. 
+Für das Backend haben wir entschieden, bei der Entwicklung Node.js zu verwenden. Node.js wird verwendet, um Anwendungen zu entwickeln, die unter Windows, MacOS und Linux laufen. Es ist ein gutes Werkzeug sowohl für das Hosting als auch für den Betrieb eines Webservers für eine React-Anwendung. Dafür gibt es zwei Hauptgründe:
+
+* Node.js arbeitet zusammen mit der NPM-Registrierung (Node Package Manager), um jedes Paket einfach über die NPM-CLI zu installieren.
+* Node.js bündelt eine React-Anwendung in einer einzigen Datei zur einfachen Kompilierung unter Verwendung mehrerer Node-Module.  
+
+Außerdem, Node.js ist eine Open-Source-Programmiersprache, die auf der V8 JavaScript Engine in Google Chrome aufbaut. Da sie die JavaScript-Sprache beibehält, muss weniger Code dupliziert werden, wodurch der Entwicklungsprozess und die Entwicklungszeit reduziert werden. 
