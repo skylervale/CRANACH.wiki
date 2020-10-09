@@ -27,7 +27,6 @@
 
 ### [Entwicklungsprozess](Entwicklungsprozess)
 * [Technologien Recherche](Technologien-Recherche)
-* [Aufgabenverteilung](Aufgabenverteilung)
 * [Bereitstellung](Bereitstellung)
 
 ### [Frontend Entwicklung](Frontend-Entwicklung)
