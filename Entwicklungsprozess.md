@@ -1,5 +1,3 @@
-# Technologien Recherche
-
 Nachdem wir unser Projektziel identifiziert haben, haben wir verschiedene Technologien verglichen, für die Frontend, Backend, Datenbank sowie die Containerisierung der Anwendung recherchiert und anhand mehrerer projektrelevanter Kriterien ausgewählt wurden.
 
 ##  1. Frontend
