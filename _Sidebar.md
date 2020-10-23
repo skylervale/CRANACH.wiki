@@ -26,8 +26,6 @@
 ## Projekt II : Entwicklung
 
 * ### [Entwicklungsprozess](Entwicklungsprozess)
-  * [Technologien Recherche](Technologien-Recherche)
-  * [Bereitstellung](Bereitstellung)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
 
