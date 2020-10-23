@@ -26,8 +26,8 @@
 ## Projekt II : Entwicklung
 
 * ### [Entwicklungsprozess](Entwicklungsprozess)
-  * Frontend
-  * Backend
+  * [Frontend](Frontend)
+  * [Backend](Backend)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
 
