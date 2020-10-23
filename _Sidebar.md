@@ -28,6 +28,7 @@
 * ### [Entwicklungsprozess](Entwicklungsprozess)
   * [Frontend](Frontend)
   * [Backend](Backend)
+  * [Bereitstellung](Bereitstellung)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
 
