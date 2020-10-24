@@ -3,4 +3,4 @@ Nachdem wir unser Projektziel identifiziert haben, haben wir verschiedene Techno
 * **[Frontend](https://github.com/ramichr/CRANACH/wiki/Frontend)**
 * **[Backend](https://github.com/ramichr/CRANACH/wiki/Backend)**
 * **[Bereitstellung](https://github.com/ramichr/CRANACH/wiki/Bereitstellung)**
-
+* **[Elasticsearch](https://github.com/ramichr/CRANACH/wiki/Elasticsearch)**
