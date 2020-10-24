@@ -46,4 +46,4 @@ _**Vergleichende Tabelle**_
 
 ### Fazit
 
-Den Statistiken zufolge hat React in den letzten Jahren im Vergleich zu AngularJS und Vue.js eine höhere Popularität, eine bessere steilere Lernkurve und mehr Downloads. Mit diesen Ergebnissen werden wir React als unser Frontend-Framework für dieses Projekt verwenden.
+Den Statistiken zufolge hat React in den letzten Jahren im Vergleich zu AngularJS und Vue.js eine höhere Popularität, eine bessere steilere Lernkurve und mehr Downloads. Mit diesen Ergebnissen werden wir **React** als unser Frontend-Framework für dieses Projekt verwenden.
