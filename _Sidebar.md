@@ -29,6 +29,7 @@
   * [Frontend](Frontend)
   * [Backend](Backend)
   * [Bereitstellung](Bereitstellung)
+  * [Elasticsearch](Elasticsearch)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
 
