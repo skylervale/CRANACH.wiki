@@ -32,7 +32,7 @@
   * [Elasticsearch](Elasticsearch)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
-  * [Projektarchitektur](Projektarchitektur)
+  * [Frontend Architektur](Frontend-Architektur)
   * [Komponenten](Komponenten)
   * [Entwicklungsphase](Entwicklungsphase)
 
