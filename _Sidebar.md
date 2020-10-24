@@ -32,6 +32,8 @@
   * [Elasticsearch](Elasticsearch)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
+  * [Projektarchitektur](Projektarchitektur)
+  * [Komponenten](Komponenten)
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
 
