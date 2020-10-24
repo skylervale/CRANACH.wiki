@@ -34,6 +34,7 @@
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
   * [Projektarchitektur](Projektarchitektur)
   * [Komponenten](Komponenten)
+  * [Entwicklungsphase](Entwicklungsphase)
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
 
