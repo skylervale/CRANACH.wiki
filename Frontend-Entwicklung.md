@@ -1,5 +1,5 @@
 Wie in dem letzten Kapitel (**[Frontend](https://github.com/ramichr/CRANACH/wiki/Frontend)**) erwähnt, wird diese Website mit React in Frontend entwickelt werden. In diesem Kapitel werden die verschiedenen Komponenten, die während des Entwicklungsprozesses des Frontends verwendet werden, erläutert.
 
-**1.** ** ** <br>
-**2.** ** ** <br>
+**1.** **[Projektarchitektur](https://github.com/ramichr/CRANACH/wiki/Projektarchitektur)** <br>
+**2.** **[Komponenten](https://github.com/ramichr/CRANACH/wiki/Komponenten)** <br>
 **3.** ** ** <br>
