@@ -33,11 +33,14 @@
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
   * [Frontend Architektur](Frontend-Architektur)
-  * [Komponenten](Komponenten)
-  * [Entwicklungsphase](Entwicklungsphase)
+  * [Zeitstrahl](Frontend-Zeitstrahl)
+  * [Komponenten](Frontend-Komponenten)
+  * [Bibliotheken](Frontend-Bibliotheken)
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
   * [Backend Architektur](Backend-Architektur)
+  * [Elasticsearch](Backend-Elasticsearch)
+
 
 ### _[Arbeitsmatrix](Arbeitsmatrix)_
 
