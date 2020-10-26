@@ -11,3 +11,5 @@ Während der Entwicklungsphase des Frontends wurden die folgenden Bibliotheken v
 * **Material-UI:** Die [Material-UI](https://material-ui.com/) wird aus einer von Google verwalteten Basis-CSS-Bibliothek namens Material Design abgeleitet. Mit den Komponenten aus der Material-UI-Bibliothek ist es sehr einfach, die Elemente des Material Design in einer React Web- oder Mobilanwendung zu verwenden. 
 
 * **Axios:** [Axios](https://github.com/axios/axios) ist eine HTTP-Client-Bibliothek, die das Senden von HTTP-Requests und die Verwaltung der Responses zwischen Frontend und Backend unterstützt.
+
+* **eslint-plugin-react:** 
