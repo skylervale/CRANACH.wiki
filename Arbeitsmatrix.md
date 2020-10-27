@@ -1,7 +1,7 @@
 |  	| ![](https://avatars0.githubusercontent.com/u/24878008?s=400&v=4) 	| ![](https://avatars1.githubusercontent.com/u/25585481?s=400&v=4) 	| ![](https://avatars0.githubusercontent.com/u/49440303?s=460&u=bbdf6f2769d13ce1198c2294d7cce364a76e53d0&v=4) 	|
 |:--------------------:	|:-------------------------------------------------------------------:	|:----------------------------------------------------------------:	|:----------------------------------------------------------------:	|
 |  	        | Maher Mahouachi | Youssef Mestiri | Rami Cheikh Rouhou |
-| Dokumentation	| 19%             | 19%             | 19%                |
-| Frontend 	| 19%             | 19%             | 19%                |
-| Backend       | 16%             | 16%             | 16%                |
-| Präsentation 	| 18%             | 18%             | 23%                |
+| Dokumentation	| %             | %             | %                |
+| Frontend 	| %             | %             | %                |
+| Backend       | %             | %             | %                |
+| Präsentation 	| %             | %             | %                |
