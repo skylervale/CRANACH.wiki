@@ -1,6 +1,6 @@
 In Elasticsearch ist ein Index eine Datenstruktur zur Speicherung der Mapping von Feldern auf die entsprechenden Dokumente. 
 
-Folgendes ist ein Mapping für Gemälde in der Datei "painting_index.js"
+Folgendes ist ein Mapping für Gemälde in der Datei **"painting_index.js"** :
 
 ```javascript
     index: "cranach_painting",
@@ -259,7 +259,7 @@ Folgendes ist ein Mapping für Gemälde in der Datei "painting_index.js"
 
 ```
 
-Folgendes ist ein Mapping für Grafiken in der Datei "graphic_index.js"
+Folgendes ist ein Mapping für Grafiken in der Datei **"graphic_index.js"** :
 
 ```javascript
     index: "cranach_graphic",
