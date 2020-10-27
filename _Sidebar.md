@@ -33,7 +33,6 @@
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
   * [Frontend Architektur](Frontend-Architektur)
-  * [Zeitstrahl](Frontend-Zeitstrahl)
   * [Komponenten](Frontend-Komponenten)
   * [Bibliotheken](Frontend-Bibliotheken)
 
