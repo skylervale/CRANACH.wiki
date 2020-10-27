@@ -1,4 +1,4 @@
-Zur Manipulation von Daten wird in diesem Projekt Elasticsearch verwendet. 
+Zur Manipulation von Daten wird in diesem Projekt [Elasticsearch](https://www.elastic.co/elasticsearch/) verwendet. 
 
 Elasticsearch ist eine Open-Source-Suchmaschine, die auf Apache Lucene basiert und in Java entwickelt wurde. Es handelt sich um eine Echtzeit verteilte und analytische Maschine, die bei der Durchführung verschiedener Arten von Suchmechanismen hilft. Es ermöglicht schnelle Suchantworten, da es statt direkt im Text einen Index durchsucht. Zusätzlich dazu ermöglicht es Volltextsuche, die völlig auf Dokumenten statt auf Tabellen oder Schemata basiert.
 
