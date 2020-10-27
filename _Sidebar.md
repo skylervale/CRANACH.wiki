@@ -26,10 +26,10 @@
 ## Projekt II : Entwicklung
 
 * ### [Technologien Scouting](Technologien-Scouting)
-  * [Frontend](Entwicklungsprozess-Frontend)
-  * [Backend](Entwicklungsprozess-Backend)
-  * [Bereitstellung](Entwicklungsprozess-Bereitstellung)
-  * [Elasticsearch](Entwicklungsprozess-Elasticsearch)
+  * [Frontend](Technologie-Frontend)
+  * [Backend](Technologie-Backend)
+  * [Bereitstellung](Technologie-Bereitstellung)
+  * [Elasticsearch](Technologie-Elasticsearch)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
   * [Frontend Architektur](Frontend-Architektur)
