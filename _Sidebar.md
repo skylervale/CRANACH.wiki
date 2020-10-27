@@ -40,7 +40,7 @@
 * ### [Backend Entwicklung](Backend-Entwicklung)
   * [Backend Architektur](Backend-Architektur)
   * [Bibliotheken](Backend-Bibliotheken)
-  * [Elasticsearch](Backend-Elasticsearch)
+  * [Mapping ES](Mapping-Elasticsearch)
 
 ### _[Arbeitsmatrix](Arbeitsmatrix)_
 
