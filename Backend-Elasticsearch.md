@@ -1,4 +1,4 @@
-Ein Index ist eine Datenstruktur zur Speicherung der Mapping von Feldern auf die entsprechenden Dokumente. 
+In Elasticsearch ist ein Index eine Datenstruktur zur Speicherung der Mapping von Feldern auf die entsprechenden Dokumente. 
 
 Folgendes ist ein Mapping für Gemälde in der Datei "painting_index.js"
 
