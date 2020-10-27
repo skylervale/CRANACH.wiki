@@ -25,7 +25,7 @@
 
 ## Projekt II : Entwicklung
 
-* ### [Entwicklungsprozess](Entwicklungsprozess)
+* ### [Technologien Scouting](Technologien-Scouting)
   * [Frontend](Entwicklungsprozess-Frontend)
   * [Backend](Entwicklungsprozess-Backend)
   * [Bereitstellung](Entwicklungsprozess-Bereitstellung)
