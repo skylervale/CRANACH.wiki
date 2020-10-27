@@ -1,7 +1,8 @@
+Ein Index ist eine Datenstruktur zur Speicherung der Mapping von Feldern auf die entsprechenden Dokumente. 
+
 Folgendes ist ein Mapping für Gemälde in der Datei "painting_index.js"
 
 ```javascript
-const painting_mapping = {
     index: "cranach_painting",
     body: {
         mappings: {
@@ -255,15 +256,12 @@ const painting_mapping = {
     }
 
 }
-module.exports = {
-    Painting: painting_mapping
-};
+
 ```
 
 Folgendes ist ein Mapping für Grafiken in der Datei "graphic_index.js"
 
 ```javascript
-const graphic_mapping = {
     index: "cranach_graphic",
     body: {
         mappings: {
@@ -519,7 +517,4 @@ const graphic_mapping = {
         }
     }
 }
-module.exports = {
-    Graphic: graphic_mapping
-};
 ```
