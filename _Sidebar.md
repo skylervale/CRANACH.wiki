@@ -25,7 +25,7 @@
 
 ## Projekt II : Entwicklung
 
-* ### [Projektgegenstand und Ziel](Projektgegenstand-und-Ziel)
+* ### [Einführung](Projekt-2-Einführung)
 
 * ### [Technologien Scouting](Technologien-Scouting)
   * [Frontend](Technologie-Frontend)
