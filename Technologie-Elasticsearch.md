@@ -1,4 +1,4 @@
-![ES](https://www.google.de/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40AIMDekTech%2Fwhat-is-elasticsearch-why-elasticsearch-advantages-of-elasticsearch-47b81b549f4d&psig=AOvVaw1ZS6MIKQQfzxkt6jwQriVH&ust=1603929505792000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPi185n91ewCFQAAAAAdAAAAABAZ)
+![ES](https://coralogix.com/wp-content/uploads/2019/03/elastic-search-700x322.png)
 
 Zur Manipulation von Daten wird in diesem Projekt [Elasticsearch](https://www.elastic.co/elasticsearch/) verwendet. 
 
