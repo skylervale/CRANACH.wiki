@@ -32,14 +32,12 @@
   * [Elasticsearch](Technologie-Elasticsearch)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
-  * [Frontend Architektur](Frontend-Architektur)
   * [Komponenten](Frontend-Komponenten)
   * [Bibliotheken](Frontend-Bibliotheken)
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
-  * [Backend Architektur](Backend-Architektur)
-  * [Bibliotheken](Backend-Bibliotheken)
   * [Mapping ES](Mapping-Elasticsearch)
+  * [Bibliotheken](Backend-Bibliotheken)
 
 ### _[Arbeitsmatrix](Arbeitsmatrix)_
 
