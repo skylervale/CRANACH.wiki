@@ -1,4 +1,4 @@
-In Elasticsearch ist ein Index eine Datenstruktur zur Speicherung der Mapping von Feldern auf die entsprechenden Dokumente. 
+Ein Index in Elasticsearch ist eine Sammlung von Dokumenten mit ähnlichen Eigenschaften und wird durch einen Namen identifiziert.Dieser Name wird verwendet, um bei der Durchführung von Indexierungs-, Such-, Aktualisierungs- und Löschoperationen mit den darin enthaltenen Dokumenten auf den Index zu verweisen.
 
 Folgendes ist ein Mapping für Gemälde in der Datei **"painting_index.js"** :
 
