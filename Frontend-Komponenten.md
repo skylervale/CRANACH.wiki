@@ -22,7 +22,7 @@ Diese Komponente enthält die Liste der Gemälde.
 Diese Komponente enthält die Informationen zu einem einzelnen Gemälde.
 
 * ### Timeline:
-Diese Komponente enthält die Timeline.
+Diese Komponente enthält der Zeitstrahl mit Jahren.
 
 * ### Gallery:
 Diese Komponente rendert eine Gruppe von Gemälden auf die Startseite.
