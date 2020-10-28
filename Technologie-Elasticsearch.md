@@ -1,3 +1,5 @@
+![ES](https://www.google.de/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40AIMDekTech%2Fwhat-is-elasticsearch-why-elasticsearch-advantages-of-elasticsearch-47b81b549f4d&psig=AOvVaw1ZS6MIKQQfzxkt6jwQriVH&ust=1603929505792000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPi185n91ewCFQAAAAAdAAAAABAZ)
+
 Zur Manipulation von Daten wird in diesem Projekt [Elasticsearch](https://www.elastic.co/elasticsearch/) verwendet. 
 
 Elasticsearch ist eine Open-Source-Suchmaschine, die auf Apache Lucene basiert und in Java entwickelt wurde. Es handelt sich um eine Echtzeit verteilte und analytische Maschine, die bei der Durchführung verschiedener Arten von Suchmechanismen hilft. Es ermöglicht schnelle Suchantworten, da es statt direkt im Text einen Index durchsucht. Zusätzlich dazu ermöglicht es Volltextsuche, die völlig auf Dokumenten statt auf Tabellen oder Schemata basiert.
