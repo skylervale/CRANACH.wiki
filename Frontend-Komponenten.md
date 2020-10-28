@@ -1,7 +1,7 @@
 Nachfolgend eine Liste der Hauptkomponenten sowie einer kurzen Beschreibung.
 
 * ### Appbar: 
-Die Appbar enthält oben links den Namen der App und oben rechts das Suchtextfeld und den Suchfilter.
+Die Appbar enthält oben links den Namen der App und oben rechts das Suchtextfeld und den Suchfilter (FilterDrawer).
 
 * ### Archivals: 
 Diese Komponente enthält eine Liste von Archiven, indem sie diese in einer Grid form anzeigt.
