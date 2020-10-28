@@ -39,7 +39,6 @@
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
   * [Mapping ES](Mapping-Elasticsearch)
-  * [Routing](Backend-Routing)
   * [Bibliotheken](Backend-Bibliotheken)
 
 ### _[Arbeitsmatrix](Arbeitsmatrix)_
