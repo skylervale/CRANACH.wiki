@@ -38,8 +38,9 @@
   * [Bibliotheken](Frontend-Bibliotheken)
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
-  * [Mapping ES](Mapping-Elasticsearch)
+  * [Mapping](Mapping-Elasticsearch)
   * [Routing](Backend-Routing)
+  * [Queries](Backend-Queries)
   * [Bibliotheken](Backend-Bibliotheken)
 
 ### _[Arbeitsmatrix](Arbeitsmatrix)_
