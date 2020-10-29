@@ -33,6 +33,8 @@
   * [Bereitstellung](Technologie-Bereitstellung)
   * [Elasticsearch](Technologie-Elasticsearch)
 
+* ### [Systemarchitektur](Systemarchitektur)
+
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
   * [Komponenten](Frontend-Komponenten)
   * [Bibliotheken](Frontend-Bibliotheken)
