@@ -36,6 +36,7 @@
 * ### [Systemarchitektur](Systemarchitektur)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
+  * [System Design](Frontend-System-Design)
   * [Komponenten](Frontend-Komponenten)
   * [Bibliotheken](Frontend-Bibliotheken)
 
@@ -44,6 +45,8 @@
   * [Routing](Backend-Routing)
   * [Queries](Backend-Queries)
   * [Bibliotheken](Backend-Bibliotheken)
+
+* ### [Fazit und Ausblick](Fazit-und-Ausblick)
 
 ### _[Arbeitsmatrix](Arbeitsmatrix)_
 
