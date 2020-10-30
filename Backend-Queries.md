@@ -1,0 +1,113 @@
+```javascript
+const classifications_aggs_body = {
+    "aggs" : {
+        "classification_agg" : {
+            "terms" : {"field" : "classification.classification"}
+        }
+    }
+}
+```
+
+
+```javascript
+const owners_aggs_body = {
+    "aggs" : {
+        "owners_agg" : {
+            "terms" : {"field" : "owner.raw"}
+        }
+    },
+    size: 0
+}
+```
+
+```javascript
+const owners_aggs_body = {
+    "aggs" : {
+        "owners_agg" : {
+            "terms" : {"field" : "owner.raw"}
+        }
+    },
+    size: 0
+}
+```
+
+```javascript
+const repositories_aggs_body = {
+    "aggs" : {
+        "repositories_agg" : {
+            "terms" : {"field" : "repository.raw"}
+        }
+    },
+    size: 0
+}
+```
+
+```javascript
+const locations_aggs_body = {
+    "aggs" : {
+        "locations_agg" : {
+            "nested": {
+                "path": "locations",
+            },
+            "aggs" : {
+                "unique_locations": {
+                    "terms": {
+                        "field": "locations.term"
+                    }
+                }
+            }
+        }
+    },
+    _source: {
+        "includes": ["locations"]
+    },
+    size: 10
+}
+```
+
+```javascript
+const artists_aggs_body = {
+    "aggs" : {
+        "artists_agg" : {
+            "nested": {
+                "path": "involvedPersons",
+            },
+            "aggs" : {
+                "unique_artists": {
+                    "terms": {
+                        "field": "involvedPersons.name.raw"
+                    }
+                }
+            }
+        }
+    },
+    _source: {
+        "includes": ["involvedPersons.name"]
+    },
+    size: 0
+}
+```
+
+```javascript
+const mediums_aggs_body = {
+    "aggs" : {
+        "medium_agg" : {
+            "terms" : {"field" : "medium.raw"}
+        }
+    },
+    _source: {
+        "includes": ["titles", "medium"]
+    }
+}
+```
+
+```javascript
+module.exports = {
+    classifications_aggs_body,
+    owners_aggs_body,
+    repositories_aggs_body,
+    locations_aggs_body,
+    artists_aggs_body,
+    mediums_aggs_body
+}
+```
