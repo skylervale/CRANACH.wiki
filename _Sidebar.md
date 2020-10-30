@@ -36,7 +36,7 @@
 * ### [Systemarchitektur](Systemarchitektur)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
-  * [System Design](Frontend-System-Design)
+  * [Frontend Design](Frontend-System-Design)
   * [Komponenten](Frontend-Komponenten)
   * [Bibliotheken](Frontend-Bibliotheken)
 
