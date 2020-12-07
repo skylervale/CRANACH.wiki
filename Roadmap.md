@@ -11,7 +11,7 @@
   * Theme Mode Switch
   * Improve UX/UI 
 
-* **Deployment:**:
+* **Deployment:**
 
 * **Documentation:**
 
