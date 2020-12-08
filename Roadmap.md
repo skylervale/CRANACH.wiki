@@ -14,4 +14,7 @@
 * **Deployment:**
 
 * **Documentation:**
+  * Testing
+  * Issues
+  * 
 
