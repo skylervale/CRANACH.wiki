@@ -53,3 +53,4 @@
 ## Projekt III - Assessment, Evaluation, Forschung und Verwertung
 
 * ### [Roadmap](https://github.com/ramichr/CRANACH/wiki/Roadmap)
+* ### [Dokumentation](https://github.com/ramichr/CRANACH/wiki/Dokumentation-Projekt-III)
