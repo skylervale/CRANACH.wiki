@@ -42,7 +42,7 @@
 
 * ### [Backend Entwicklung](Backend-Entwicklung)
   * [Mapping](Mapping-Elasticsearch)
-  * [Es Client](Es-Client)
+  * [Elasticsearch Client](Elasticsearch-Client)
   * [Routing](Backend-Routing)
   * [Queries](Backend-Queries)
   * [Bibliotheken](Backend-Bibliotheken)
