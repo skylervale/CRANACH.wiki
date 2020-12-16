@@ -4,5 +4,5 @@ um ein Minimal Viable Product zu haben. muss die App immer stabil sein auch mit 
 * **[Deployement](Projekt-3-Deployement)**
 * **[Unit Tests](Projekt-3-Unit-tests)**
 * **[Performance Tests](Projekt-3-Proformance-tests)**
-* **[UX/UI-Verbesserung](Projekt-3-UX/UI-Verbesserung)**
+* **[UX/UI-Verbesserung](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)**
 
