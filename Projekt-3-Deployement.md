@@ -12,4 +12,7 @@ Wir haben uns für [Amazon web Services](https://aws.amazon.com/de/elasticsearch
 ![Google Cloud Containers](https://lh3.googleusercontent.com/-tAYSD3B0Mk8/X9nxHkNtkxI/AAAAAAAAFP4/SABlOWpNYuMykZWZGCEfGzAqP6mDZ27tgCK8BGAsYHg/s0/2020-12-16.png)
 > Preisliste für Google Cloud Containers. <br> 
 > Quelle: [https://cloud.google.com/storage/pricing](https://cloud.google.com/storage/pricing)
-* **Andere Möglichkeiten:** 
+
+* **Finale Entscheidung:** 
+
+Schließlich entschieden wir uns, sowohl Elasticsearch, Nodejs-Server als auch Reactjs-Client auf der gleichen Hosting-Plattform einzusetzen. Das ist Amazon Web Services, es wird uns eine 1-Jahres-Testlizenz zur Verfügung stellen.
