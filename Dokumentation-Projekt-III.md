@@ -1,4 +1,3 @@
-# Dokumentation Projekt III
 um ein Minimal Viable Product zu haben. muss die App immer stabil sein auch mit höhem Verkehr und mit großen Datensätzen. deswegen kommen ein paar Testingprozesse zum Einsatz. 
 
 
