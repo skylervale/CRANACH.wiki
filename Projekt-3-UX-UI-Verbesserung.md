@@ -1,0 +1,5 @@
+*  **UI/UX-Verbesserung**:
+   * Verbesserung der Navigation auf der Zeitstrahl: Der Zeitstrahl ist das wichtigste Element unserer Website. Er muss außer der volle Funktionalität einfach zu bedienen und attraktiv und schell (Lazy Loading der Bilder) sein fur eine bessere UX. 
+   * Verbesserung der Filteroptionen und Problem bei der Auswahl mehrerer Filteroptionen behoben
+   * FilterDrawer/Seiten benutzerfreundlich gestalten (Filteroptionen zurücksetzen und Beschriftungen hinzufügen)
+dem Benutzen ermöglichen, Farbe und Modus des Themas zu wechseln
