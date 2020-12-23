@@ -15,7 +15,24 @@ Code: 200
 
 ```javascript
 {
-1500:[{}]
+   1500:[
+      {
+        id: "document_id",
+        dating: {},
+        titles: {},
+        images: {}
+
+      }
+   ],
+   1505:[
+      {
+        id: "document_id_2",
+        dating: {},
+        titles: {},
+        images: {}
+
+      }
+   ]
 }
 ```
 
