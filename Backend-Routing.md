@@ -10,8 +10,8 @@ Example Request with Axios:
 ```javascript
 axios.get(`http://localhost:9000/paintings/timeline`)
 ```
-Example Response:
-Code: 200
+Example Response: <br>
+Code: `200`
 
 ```javascript
 {
@@ -35,5 +35,9 @@ Code: 200
    ]
 }
 ```
-
+Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften:
+* ID: ist die Elasticsearch-Dokument-ID
+* Titles: enthält einen oder mehrere Titel
+* Dating: 
+* Images:
 
