@@ -1,3 +1,5 @@
+## Paintings
+
 Request URL:
 ```javascript
 /paintings/timeline
@@ -41,3 +43,5 @@ Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszei
 * Dating: 
 * Images:
 
+
+## Graphics
