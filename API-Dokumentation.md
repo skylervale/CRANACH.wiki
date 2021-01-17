@@ -60,19 +60,19 @@ axios.get(`http://localhost:9000/paintings/search`)
       dating: {dated: "", begin: 0000, end: 0000, remarks: "", historicEventInformations: []},
       description: "",
       dimensions: "",
-      exhibitionHistory: ""
-      id: ""
-      images: {infos: {maxDimensions: {width: 0000, height: 0000}},…}
-      inscription: ""
-      inventoryNumber: ""
-      involvedPersons: [,…]
-      involvedPersonsNames: [,…]
-      isBestOf: false
+      exhibitionHistory: "",
+      id: "",
+      images: {infos: {maxDimensions: {width: 0000, height: 0000}},…},
+      inscription: "",
+      inventoryNumber: "",
+      involvedPersons: [,…],
+      involvedPersonsNames: [,…],
+      isBestOf: false,
       keywords: [{type: "", term: "",… }],
       langCode: "de",
       locations: [{type: "", term: "",…}],
       markings: "",
-      medium: "Malerei auf Rotbuchenholz (Fagus sp.)↵↵[Kunsthistorisches Museum, revised 2011]",
+      medium: "",
       objectId: 000000,
       objectName: "",
       owner: "",
@@ -80,7 +80,7 @@ axios.get(`http://localhost:9000/paintings/search`)
       publications: [{title: "", pageNumber: "", referenceId: ""}],
       references: [],
       relatedWorks: "",
-      repository: "Kunsthistorisches Museum, Wien",
+      repository: "",
       restorationSurveys: [],
       secondaryReferences: [],
       signature: "",
@@ -215,10 +215,10 @@ axios.get(`http://localhost:9000/graphics/search`)
         isVirtual: false,
         keywords: [],
         langCode: "de",
-        locations: [{type: "Standort Cranach Objekt", term: "Braunschweig", path: "", url: ""},…],
+        locations: [{type: "", term: "", path: "", url: ""},…],
         markings: "",
         medium: "",
-        objectId: 934964,
+        objectId: 000000,
         objectName: "",
         owner: "",
         provenance: "",
@@ -229,7 +229,7 @@ axios.get(`http://localhost:9000/graphics/search`)
         restorationSurveys: [{type: "", project: "", overallAnalysis: "", remarks: "",…}],
         signature: "",
         sortingNumber: "",
-        structuredDimension: {element: "", width: "0.00", height: "24.20"},
+        structuredDimension: {element: "", width: "0.00", height: "00.00"},
         titles: [{type: "", title: "", remarks: ""}]
       }
     ],
