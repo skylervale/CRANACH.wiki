@@ -19,7 +19,6 @@ axios.get(`http://localhost:9000/paintings/timeline`)
         dating: {},
         titles: {},
         images: {}
-
       }
    ],
    1505:[
@@ -28,7 +27,6 @@ axios.get(`http://localhost:9000/paintings/timeline`)
         dating: {},
         titles: {},
         images: {}
-
       }
    ]
 }
@@ -107,7 +105,69 @@ axios.get(`http://localhost:9000/paintings/getFilters`)
 
 ```javascript
 {
+    artists: [
+           "Lucas Cranach der Ältere",
+           "Werkstatt Lucas Cranach der Ältere",
+           "Lucas Cranach der Jüngere",
+           "Werkstatt Lucas Cranach der Jüngere",
+           "Anonymer Meister der Cranach-Werkstatt",
+           "Hans Cranach",
+           "Meister der Gregorsmesse",
+           "Meister des Pflockschen Altars",
+           "Simon Franck"
+    ],
 
+    classifications: [
+           "Malerei", 
+           "Druckgrafik",
+           "Druck- und Schriftgut",
+           "Gemälde"
+    ],
+
+    locations: [
+           "Dresden",
+           "Berlin",
+           "Wien", 
+           "Aschaffenburg",
+           "Coburg",
+           "Leipzig",
+           "Wittenberg",
+           "Weimar",
+           "Grunewald",
+           "Gotha"
+    ],
+
+    mediumValues: [
+           "Malerei auf Holz",
+           "Malerei auf Leinwand",
+           "Malerei auf Leinwand auf Holz",
+           "Malerei auf Pergament"
+    ],
+
+    owners: [
+           "Privatbesitz",
+           "Kunsthistorisches Museum, Wien",
+           "Bayerische Staatsgemäldesammlungen",
+           "Staatliche Museen zu Berlin, Gemäldegalerie",
+           "Kunstsammlungen der Veste Coburg, Coburg",
+           "Klassik Stiftung Weimar, Museen",
+           "Ev. Kirchgemeinde St. Johannis und St. Marien, Dessau",
+           "Staatliche Kunsthalle Karlsruhe",
+           "Stiftung Schloss Friedenstein, Gotha"
+    ],
+
+    repositories: [
+           "Privatbesitz",
+           "Kunsthistorisches Museum, Wien",
+           "Staatliche Kunstsammlungen Dresden",
+           "Kunstsammlungen der Veste Coburg, Coburg",
+           "Staatsgalerie im Schloss Johannisburg, Aschaffenburg",
+           "Gemälde nicht erhalten",
+           "Staatliche Museen zu Berlin, Gemäldegalerie",
+           "Germanisches Nationalmuseum, Nürnberg",
+           "Klassik Stiftung Weimar, Museen",
+           "Jagdschloss Grunewald"
+    ]        
 }
 ```
 Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
