@@ -185,13 +185,42 @@ axios.get(`http://localhost:9000/paintings/getPainting`)
 
 ```javascript
 {
-
+      additionalTextInformation: [{type: "Beschreibung/ Interpretation/ Kommentare",…}]
+      bibliography: "",
+      catalogWorkReferences: [],
+      classification: {classification: ""},
+      dating: {dated: "", begin: 0000, end: 0000, remarks: "",…},
+      description: ""
+      dimensions: ""
+      exhibitionHistory: ""
+      images: {infos: {maxDimensions: {width: 2125, height: 2922}},…}
+      inscription: ""
+      inventoryNumber: ""
+      involvedPersons: [{id: "", role: "", name: "", prefix: "", suffix: "",…}]
+      involvedPersonsNames: [,…]
+      isBestOf: true,
+      keywords: [{type: "", term: "",…}, {type: "", term: "",…},…]
+      langCode: "de",
+      locations: [{type: "", term: "",…},…]
+      markings: ""
+      medium: ""
+      objectId: 000000,
+      objectName: ""
+      owner: ""
+      provenance: ""
+      publications: [{title: "", pageNumber: "000", referenceId: "000"},…]
+      references: []
+      relatedWorks: ""
+      repository: ""
+      restorationSurveys: [{type: "", project: "", overallAnalysis: "", remarks: "",…},…]
+      secondaryReferences: [{text: "", inventoryNumber: "", remark: ""}]
+      signature: ""
+      sortingNumber: ""
+      structuredDimension: {element: "", width: "0.00", height: "00.00"}
+      titles: [{type: "Titel", title: "", remarks: ""},…]
 }
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
-
-
-
+Die folgende Antwort enthält die Details zu einem einzelnen Gemälde. : Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
 
 
 
