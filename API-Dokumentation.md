@@ -185,39 +185,39 @@ axios.get(`http://localhost:9000/paintings/getPainting`)
 
 ```javascript
 {
-      additionalTextInformation: [{type: "Beschreibung/ Interpretation/ Kommentare",…}]
+      additionalTextInformation: [{type: "Beschreibung/ Interpretation/ Kommentare",…}],
       bibliography: "",
       catalogWorkReferences: [],
       classification: {classification: ""},
       dating: {dated: "", begin: 0000, end: 0000, remarks: "",…},
-      description: ""
-      dimensions: ""
-      exhibitionHistory: ""
-      images: {infos: {maxDimensions: {width: 2125, height: 2922}},…}
-      inscription: ""
-      inventoryNumber: ""
-      involvedPersons: [{id: "", role: "", name: "", prefix: "", suffix: "",…}]
-      involvedPersonsNames: [,…]
+      description: "",
+      dimensions: "",
+      exhibitionHistory: "",
+      images: {infos: {maxDimensions: {width: 2125, height: 2922}},…},
+      inscription: "",
+      inventoryNumber: "",
+      involvedPersons: [{id: "", role: "", name: "", prefix: "", suffix: "",…}],
+      involvedPersonsNames: [,…],
       isBestOf: true,
-      keywords: [{type: "", term: "",…}, {type: "", term: "",…},…]
+      keywords: [{type: "", term: "",…}, {type: "", term: "",…},…],
       langCode: "de",
-      locations: [{type: "", term: "",…},…]
-      markings: ""
-      medium: ""
+      locations: [{type: "", term: "",…},…],
+      markings: "",
+      medium: "",
       objectId: 000000,
-      objectName: ""
-      owner: ""
-      provenance: ""
-      publications: [{title: "", pageNumber: "000", referenceId: "000"},…]
-      references: []
-      relatedWorks: ""
-      repository: ""
-      restorationSurveys: [{type: "", project: "", overallAnalysis: "", remarks: "",…},…]
-      secondaryReferences: [{text: "", inventoryNumber: "", remark: ""}]
-      signature: ""
-      sortingNumber: ""
-      structuredDimension: {element: "", width: "0.00", height: "00.00"}
-      titles: [{type: "Titel", title: "", remarks: ""},…]
+      objectName: "",
+      owner: "",
+      provenance: "",
+      publications: [{title: "", pageNumber: "000", referenceId: "000"},…],
+      references: [],
+      relatedWorks: "",
+      repository: "",
+      restorationSurveys: [{type: "", project: "", overallAnalysis: "", remarks: "",…},…],
+      secondaryReferences: [{text: "", inventoryNumber: "", remark: ""}],
+      signature: "",
+      sortingNumber: "",
+      structuredDimension: {element: "", width: "0.00", height: "00.00"},
+      titles: [{type: "Titel", title: "", remarks: ""},…],
 }
 ```
 Die folgende Antwort enthält die Details zu einem einzelnen Gemälde. : Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
@@ -336,7 +336,71 @@ axios.get(`http://localhost:9000/graphics/getFilters`)
 **_Code:_** `200`
 
 ```javascript
+{
+     artists: [
+           "Lucas Cranach der Ältere",
+           "Werkstatt Lucas Cranach der Ältere",
+           "Lucas Cranach der Jüngere",
+           "Werkstatt Lucas Cranach der Jüngere",
+           "Anonymer Meister der Cranach-Werkstatt",
+           "Hans Cranach",
+           "Meister der Gregorsmesse",
+           "Meister des Pflockschen Altars",
+           "Simon Franck"
+    ],
 
+    classifications: [
+           "Druckgrafik"
+    ],
+
+    locations: [
+           "Wien",
+           "Dresden",
+           "Coburg",
+           "Düsseldorf",
+           "Eisenach",
+           "Basel",
+           "Braunschweig",
+           "New York",
+           "Weimar",
+           "Amsterdam"
+    ],
+
+    mediumValues: [
+           "Druck auf Papier",
+           "Holzschnitt",
+           "Holzschnitt und Typendruck",
+           "Druck auf Vergépapier",
+           "Holzschnitt, koloriert",
+           "Druck auf Pergament",
+           "Druck auf Velinpapier",
+    ],
+
+    owners: [
+           "Albertina, Wien",
+           "Germanisches Nationalmuseum, Nürnberg",
+           "Österreichische Nationalbibliothek <Wien>",
+           "Staatliche Kunstsammlungen Dresden",
+           "Kunstsammlungen der Veste Coburg, Coburg",
+           "Herzog Anton Ulrich-Museum, Braunschweig",
+           "Kunstpalast",
+           "Kupferstich-Kabinett, Staatliche Kunstsammlung, Dresden",
+           "The Metropolitan Museum of Art, New York"
+    ],
+
+    repositories: [
+           "Albertina, Wien",
+           "Germanisches Nationalmuseum, Nürnberg",
+           "Österreichische Nationalbibliothek <Wien>",
+           "Staatliche Kunstsammlungen Dresden",
+           "Kunstsammlungen der Veste Coburg, Coburg",
+           "Herzog Anton Ulrich-Museum, Braunschweig",
+           "Kunstpalast",
+           "Kupferstich-Kabinett, Staatliche Kunstsammlung, Dresden",
+           "The Metropolitan Museum of Art, New York"
+    ]        
+
+}
 ```
 
 
@@ -352,6 +416,40 @@ axios.get(`http://localhost:9000/graphics/getGraphic`)
 **_Code:_** `200`
 
 ```javascript
-
+{
+      additionalTextInformation: [],
+      bibliography: "",
+      catalogWorkReferences: [{description: "", referenceNumber: "", remarks: ""},…],
+      classification: {classification: "", condition: "", printProcess: ""},
+      conditionLevel: 0,
+      dating: {dated: "", begin: 0000, end: 0000, remarks: "",…},
+      description: "",
+      dimensions: "",
+      exhibitionHistory: "",
+      images: {infos: {maxDimensions: {width: 0000, height: 0000}},…},
+      inscription: "",
+      inventoryNumber: "",
+      involvedPersons: [{id: "", role: "", name: "", prefix: "", suffix: "",…}],
+      involvedPersonsNames: [,…],
+      isVirtual: false,
+      keywords: [{type: "", term: "", path: "", url: ""},…],
+      langCode: "de",
+      locations: [{type: "", term: "", path: "", url: ""},…],
+      markings: "",
+      medium: "",
+      objectId: 000000,
+      objectName: "",
+      owner: "",
+      provenance: "",
+      publications: [{title: "", pageNumber: "", referenceId: ""},…],
+      references: {reprints: [{text: "", inventoryNumber: "", remark: ""}], relatedWorks: []},
+      relatedWorks: "",
+      repository: "",
+      restorationSurveys: [{type: "", project: "", overallAnalysis: "", remarks: "",…}],
+      signature: "",
+      sortingNumber: "",
+      structuredDimension: {element: "", width: "0.00", height: "00.00"},
+      titles: [{type: "", title: "",…}]
+}
 ```
 
