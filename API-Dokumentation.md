@@ -31,11 +31,11 @@ axios.get(`http://localhost:9000/paintings/timeline`)
    ]
 }
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften:
+Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Informationen:
 * **_ID:_** ist die Elasticsearch-Dokument-ID
 * **_Titles:_** enthält einen oder mehrere Titel
-* **_Dating:_** 
-* **_Images:_**
+* **_Dating:_** enthät die Entstehungsjahr
+* **_Images:_** enthält das Bild des Gemäldes
 
 
 ## 2) Request URL:  ```/paintings/search```
@@ -90,7 +90,7 @@ axios.get(`http://localhost:9000/paintings/search`)
  2: [...]
 }
 ```
-
+Durch Eingabe in das Suchfeld gibt die Abfrage eine Liste von Gemälden über das eingegebene Detail zurück. Sie enthält eine Tabelle von Objekten, die die Details jedes Gemäldes enthält. Detaillierte Informationen über die Antwort finden Sie in der Dokumentation unter **[Datenstrukturen-der-CDA-API](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)**
 
 
 ## 3) Request URL:  ```/paintings/getFilters```
@@ -170,8 +170,7 @@ axios.get(`http://localhost:9000/paintings/getFilters`)
     ]        
 }
 ```
-
-
+Wenn man auf das Symbol auf der rechten Seite der Navigationsleiste klickt, wird ein Suchfilter eingeblendet. Es enthält verschiedene Suchoptionen für die Benutzer. Die Antwort gibt eine Liste von Gemälden basierend auf den gewünschten Suchfiltern zurück. Detaillierte Informationen über die Abfrage finden Sie in der Dokumentation unter **[Datenstrukturen-der-CDA-API](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)**
 
 ## 4) Request URL:  ```/paintings/getPainting```
 **_Method:_** `GET`
@@ -220,7 +219,88 @@ axios.get(`http://localhost:9000/paintings/getPainting`)
       titles: [{type: "Titel", title: "", remarks: ""},…],
 }
 ```
-Die folgende Antwort enthält die Details zu einem einzelnen Gemälde. : Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
+Die folgende Abfrage enthält die Details zu einem einzelnen Gemälde. Detaillierte Informationen über die Abfrage finden Sie in der Dokumentation unter **[Datenstrukturen-der-CDA-API](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -266,7 +346,11 @@ Code: `200`
    ]
 }
 ```
-
+Diese Abfrage gibt eine Liste von Grafiken zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Grafiksobjekt enthält die folgenden Informationen:
+* **_ID:_** ist die Elasticsearch-Dokument-ID
+* **_Titles:_** enthält einen oder mehrere Titel
+* **_Dating:_** enthät die Entstehungsjahr
+* **_Images:_** enthält das Bild des Grafiks
 
 ## 2) Request URL:  ```/graphics/search ```
 **_Method:_** `GET`
@@ -322,6 +406,7 @@ axios.get(`http://localhost:9000/graphics/search`)
   2: [...]
 }
 ```
+Durch Eingabe in das Suchfeld gibt die Abfrage eine Liste von Grafiken über das eingegebene Detail zurück. Sie enthält eine Tabelle von Objekten, die die Details jedes Grafiks enthält. Detaillierte Informationen über die Antwort finden Sie in der Dokumentation unter **[Datenstrukturen-der-CDA-API](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)**
 
 
 
@@ -402,7 +487,7 @@ axios.get(`http://localhost:9000/graphics/getFilters`)
 
 }
 ```
-
+Wenn man auf das Symbol auf der rechten Seite der Navigationsleiste klickt, wird ein Suchfilter eingeblendet. Es enthält verschiedene Suchoptionen für die Benutzer. Die Antwort gibt eine Liste von Grafiken basierend auf den gewünschten Suchfiltern zurück. Detaillierte Informationen über die Abfrage finden Sie in der Dokumentation unter **[Datenstrukturen-der-CDA-API](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)**
 
 
 ## 4) Request URL:  ```/graphics/getGraphic ```
@@ -453,3 +538,4 @@ axios.get(`http://localhost:9000/graphics/getGraphic`)
 }
 ```
 
+Die folgende Abfrage enthält die Details zu einem einzelnen Grafiken. Detaillierte Informationen über die Abfrage finden Sie in der Dokumentation unter **[Datenstrukturen-der-CDA-API](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)**
