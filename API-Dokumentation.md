@@ -90,7 +90,7 @@ axios.get(`http://localhost:9000/paintings/search`)
  2: [...]
 }
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
+
 
 
 ## 3) Request URL:  ```/paintings/getFilters```
@@ -170,7 +170,7 @@ axios.get(`http://localhost:9000/paintings/getFilters`)
     ]        
 }
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
+
 
 
 ## 4) Request URL:  ```/paintings/getPainting```
@@ -237,11 +237,7 @@ Code: `200`
    ]
 }
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften:
-* **_ID:_** ist die Elasticsearch-Dokument-ID
-* **_Titles:_** enthält einen oder mehrere Titel
-* **_Dating:_** 
-* **_Images:_**
+
 
 ## 2) Request URL:  ```/graphics/search ```
 **_Method:_** `GET`
@@ -297,7 +293,7 @@ axios.get(`http://localhost:9000/graphics/search`)
   2: [...]
 }
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
+
 
 
 ## 3) Request URL:  ```/graphics/getFilters ```
@@ -313,7 +309,7 @@ axios.get(`http://localhost:9000/graphics/getFilters`)
 ```javascript
 
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
+
 
 
 ## 4) Request URL:  ```/graphics/getGraphic ```
@@ -329,4 +325,4 @@ axios.get(`http://localhost:9000/graphics/getGraphic`)
 ```javascript
 
 ```
-Diese Abfrage gibt eine Liste von Bildern zurück, die nach ihrer Entstehungszeit gruppiert sind. Jedes Gemäldeobjekt enthält die folgenden Eigenschaften: Siehe Dokumentation [hier](https://github.com/ramichr/CRANACH/wiki/Datenstrukturen-der-CDA-API)
+
