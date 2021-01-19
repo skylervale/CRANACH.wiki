@@ -1,12 +1,11 @@
 ## Projekt I : Vision und Konzept
 
-* ### Konzept
-  * [Einführung](Einführung)
-  * [Stakeholder](Stakeholder)
-  * [Anforderungen](Anforderungen)
-  * [Struktur & Design](Struktur-&-Design) 
-  * [Architektur & Technologie-Stack](Architektur-&-Technologie-Stack)
-  * [Fazit / Ausblick](Fazit)
+* ### [Einführung](Einführung)
+* ### [Stakeholder](Stakeholder)
+* ### [Anforderungen](Anforderungen)
+* ### [Struktur & Design](Struktur-&-Design)
+* ### [Architektur & Technologie-Stack](Architektur-&-Technologie-Stack)
+* ### [Fazit / Ausblick](Fazit)
 
 
 ## Projekt II : Entwicklung
@@ -48,7 +47,7 @@
 
 
 
-## Anhang
+### _Anhang_
   * [Brainstorming](Brainstorming)
   * [Business Design Workshop](Business-Design-Workshop)
   * [Vollständige Stakeholder](Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
