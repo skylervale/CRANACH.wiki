@@ -8,20 +8,6 @@
   * [Architektur & Technologie-Stack](Architektur-&-Technologie-Stack)
   * [Fazit / Ausblick](Fazit)
 
-* ### Anhang
-  * [Brainstorming](Brainstorming)
-  * [Business Design Workshop](Business-Design-Workshop)
-  * [Vollständige Stakeholder](Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
-  * [Anforderungen](Auflistung-der-optionalen-Anforderungen)
-  * [Interviewleitfaden](Interviewleitfaden)
-  * [Interviews](Interviews)
-  * [Design Sprint](Design-Sprint)
-  * [User Test Leitfaden](User-Test-Leitfaden)
-  * [User Test](User-Test)
-  * [Datenstrukturen der CDA API](Datenstrukturen-der-CDA-API)
-  * [Wichtige Attribute](Wichtige-Attribute)
-  * [Filter & Suche](Filter-&-Suche)
-  * [Weitere Funktionen & Anreicherungen](Weitere-Funktionen-&-Anreicherungen)
 
 ## Projekt II : Entwicklung
 
@@ -59,3 +45,20 @@
   * [Unit Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Unit-tests)
   * [Performance Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Proformance-tests)
   * [UX/UI-Verbesserung](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)
+
+
+
+## Anhang
+  * [Brainstorming](Brainstorming)
+  * [Business Design Workshop](Business-Design-Workshop)
+  * [Vollständige Stakeholder](Vollst%C3%A4ndige-Auflistung-der-Stakeholder)
+  * [Anforderungen](Auflistung-der-optionalen-Anforderungen)
+  * [Interviewleitfaden](Interviewleitfaden)
+  * [Interviews](Interviews)
+  * [Design Sprint](Design-Sprint)
+  * [User Test Leitfaden](User-Test-Leitfaden)
+  * [User Test](User-Test)
+  * [Datenstrukturen der CDA API](Datenstrukturen-der-CDA-API)
+  * [Wichtige Attribute](Wichtige-Attribute)
+  * [Filter & Suche](Filter-&-Suche)
+  * [Weitere Funktionen & Anreicherungen](Weitere-Funktionen-&-Anreicherungen)
