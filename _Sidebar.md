@@ -29,7 +29,7 @@
   * [Mapping](Mapping-Elasticsearch)
   * [Elasticsearch Client](Elasticsearch-Client)
   * [API Dokumentation](API-Dokumentation)
-  * [Queries](Backend-Queries)
+  * [Suche/Filter](Suche-Filter)
   * [Bibliotheken](Backend-Bibliotheken)
 
 * ### [Fazit und Ausblick](Fazit-und-Ausblick)
