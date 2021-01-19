@@ -55,3 +55,7 @@
 
 * ### [Roadmap](https://github.com/ramichr/CRANACH/wiki/Roadmap)
 * ### [Dokumentation](https://github.com/ramichr/CRANACH/wiki/Dokumentation-Projekt-III)
+  * [Deployement](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Deployement)
+  * [Unit Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Unit-tests)
+  * [Performance Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Proformance-tests)
+  * [UX/UI-Verbesserung](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)
