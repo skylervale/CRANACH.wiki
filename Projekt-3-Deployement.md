@@ -12,6 +12,9 @@ Google Cloud Platform ist ein Anbieter von Computing-Ressourcen für die Bereits
 
 ## Warum nutzen wir Google Cloud Platform:
 
+## Bereitstellung mit Google Cloud:
+
+
 
 
 
