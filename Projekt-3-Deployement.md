@@ -10,9 +10,22 @@ Für die Bereitstellung unseres Projekts werden wir die [Google Cloud Platform](
 ## Was ist Google Cloud Platform:
 Google Cloud Platform ist ein Anbieter von Computing-Ressourcen für die Bereitstellung und den Betrieb von Anwendungen im Web. Seine Besonderheit ist die Bereitstellung eines Raums für Einzelpersonen und Unternehmen, um Software zu erstellen und auszuführen, und es nutzt das Web, um sich mit den Nutzern dieser Software zu verbinden.
 
-## Warum nutzen wir Google Cloud Platform:
+## Vorteile des Google Cloud Platforms:
 
 ## Bereitstellung mit Google Cloud:
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
