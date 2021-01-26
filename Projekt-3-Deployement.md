@@ -11,6 +11,12 @@ Für die Bereitstellung unseres Projekts werden wir die [Google Cloud Platform](
 Google Cloud Platform ist ein Anbieter von Computing-Ressourcen für die Bereitstellung und den Betrieb von Anwendungen im Web. Seine Besonderheit ist die Bereitstellung eines Raums für Einzelpersonen und Unternehmen, um Software zu erstellen und auszuführen, und es nutzt das Web, um sich mit den Nutzern dieser Software zu verbinden.
 
 ## Vorteile des Google Cloud Platforms:
+Google Cloud Platform bietet einige Vorteile für seine Nutzer. 
+* **Bessere Kosten als bei anderen Hosting-Plattformen:** 
+Google rechnet in Schritten von einer Minute ab (mit einer Mindestgebühr von 10 Minuten), was bedeutet, dass die Nutzer nur für die genutzte Rechenzeit bezahlen. Außerdem bietet **GCP** reduzierte Preise für lang laufende Workloads, ohne dass eine vorherige Verpflichtung erforderlich ist. Zum Beispiel erhalten Benutzer einen Rabatt, wenn sie VMs für einen Monat nutzen. Bei **AWS** beispielsweise sind Vorauszahlungen erforderlich, um die Rabatte in Anspruch nehmen zu können, und **Azure** bietet nur einen Rabatt von 5 % bei einer Vorauszahlung von 12 Monaten.
+
+
+
 
 ## Bereitstellung mit Google Cloud:
 
