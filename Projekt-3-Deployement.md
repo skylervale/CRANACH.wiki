@@ -1,3 +1,21 @@
+Für die Bereitstellung unseres Projekts werden wir die [Google Cloud Platform](https://cloud.google.com/) verwenden.
+
+<p align="center">
+	<kbd>
+  		<img width="40%" src="https://miro.medium.com/max/12516/1*CMz4r3-pEFp3Po6oHv-JxQ.png">
+	</kbd>
+</p>
+<br>
+
+## Was ist Google Cloud Platform:
+Google Cloud Platform ist ein Anbieter von Computing-Ressourcen für die Bereitstellung und den Betrieb von Anwendungen im Web. Seine Besonderheit ist die Bereitstellung eines Raums für Einzelpersonen und Unternehmen, um Software zu erstellen und auszuführen, und es nutzt das Web, um sich mit den Nutzern dieser Software zu verbinden.
+
+## Warum nutzen wir Google Cloud Platform:
+
+
+
+
+
 
 <!--- Nach einer Suche auf mehreren Deployment-Plattformen haben wir herausgefunden, dass die meisten von ihnen kostenpflichtig sind.  In diesem Fall haben wir uns für die günstigste unter allen entschieden. 
 Wir haben uns für [Amazon web Services](https://aws.amazon.com/de/elasticsearch-service/pricing/) für die Bereitstellung von [ElasticSearch](https://www.elastic.co/de/pricing/) anstelle von Heroku entschieden, da die Abrechnung nach der Anzahl der Anfragen erfolgt, die auf dem Server aufgerufen werden, und nicht nach einer monatlichen Abrechnung auf Heroku.
