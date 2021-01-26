@@ -1,4 +1,7 @@
-Nach einer Suche auf mehreren Deployment-Plattformen haben wir herausgefunden, dass die meisten von ihnen kostenpflichtig sind.  In diesem Fall haben wir uns für die günstigste unter allen entschieden. 
+
+
+
+<!--- Nach einer Suche auf mehreren Deployment-Plattformen haben wir herausgefunden, dass die meisten von ihnen kostenpflichtig sind.  In diesem Fall haben wir uns für die günstigste unter allen entschieden. 
 Wir haben uns für [Amazon web Services](https://aws.amazon.com/de/elasticsearch-service/pricing/) für die Bereitstellung von [ElasticSearch](https://www.elastic.co/de/pricing/) anstelle von Heroku entschieden, da die Abrechnung nach der Anzahl der Anfragen erfolgt, die auf dem Server aufgerufen werden, und nicht nach einer monatlichen Abrechnung auf Heroku.
 <br>
 * **Heroku: für Server und Frontend:** <br>
@@ -16,4 +19,4 @@ Wir haben uns für [Amazon web Services](https://aws.amazon.com/de/elasticsearch
 * **Finale Entscheidung:** 
 
 Schließlich entschieden wir uns, sowohl Elasticsearch, Nodejs-Server als auch Reactjs-Client auf der gleichen Hosting-Plattform einzusetzen. Das ist Amazon Web Services, es wird uns eine 1-Jahres-Testlizenz zur Verfügung stellen.
-[Link](https://aws.amazon.com/free/?trk=ps_a134p000003yhYuAAI&trkCampaign=acq_paid_search_brand&sc_channel=ps&sc_campaign=acquisition_DACH&sc_publisher=google&sc_category=core-main&sc_country=DACH&sc_geo=EMEA&sc_outcome=Acquisition&sc_detail=%2Baws&sc_content=Brand_Core_aws_bmm&sc_matchtype=b&sc_segment=456911458974&sc_medium=ACQ-P|PS-GO|Brand|Desktop|SU|Core-Main|Core|DACH|EN|Text&s_kwcid=AL!4422!3!456911458974!b!!g!!%2Baws&ef_id=CjwKCAiA_eb-BRB2EiwAGBnXXu09FLl78gpfu2hAgj9Z9V-TBQyp9HxCmGYe72pr6dppcBzsPORmCBoCuN0QAvD_BwE:G:s&s_kwcid=AL!4422!3!456911458974!b!!g!!%2Baws&all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc) zu aws Perisen
+[Link](https://aws.amazon.com/free/?trk=ps_a134p000003yhYuAAI&trkCampaign=acq_paid_search_brand&sc_channel=ps&sc_campaign=acquisition_DACH&sc_publisher=google&sc_category=core-main&sc_country=DACH&sc_geo=EMEA&sc_outcome=Acquisition&sc_detail=%2Baws&sc_content=Brand_Core_aws_bmm&sc_matchtype=b&sc_segment=456911458974&sc_medium=ACQ-P|PS-GO|Brand|Desktop|SU|Core-Main|Core|DACH|EN|Text&s_kwcid=AL!4422!3!456911458974!b!!g!!%2Baws&ef_id=CjwKCAiA_eb-BRB2EiwAGBnXXu09FLl78gpfu2hAgj9Z9V-TBQyp9HxCmGYe72pr6dppcBzsPORmCBoCuN0QAvD_BwE:G:s&s_kwcid=AL!4422!3!456911458974!b!!g!!%2Baws&all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc) zu aws Perisen --->
