@@ -15,11 +15,16 @@ Google Cloud Platform bietet einige Vorteile für seine Nutzer.
 * **Bessere Kosten als bei anderen Hosting-Plattformen:** 
 Google rechnet in Schritten von einer Minute ab (mit einer Mindestgebühr von 10 Minuten), was bedeutet, dass die Nutzer nur für die genutzte Rechenzeit bezahlen. Außerdem bietet **GCP** reduzierte Preise für lang laufende Workloads, ohne dass eine vorherige Verpflichtung erforderlich ist. Zum Beispiel erhalten Benutzer einen Rabatt, wenn sie VMs für einen Monat nutzen. Bei **AWS** beispielsweise sind Vorauszahlungen erforderlich, um die Rabatte in Anspruch nehmen zu können, und **Azure** bietet nur einen Rabatt von 5 % bei einer Vorauszahlung von 12 Monaten.
 
+* **Die Automatisierung der Bereitstellung von modernen Anwendungen:** 
+Eine App besteht aus vielen Komponenten, weshalb manche Entwickler es vorziehen, ihre Apps zunächst in der Cloud zu bauen ("Cloud-native"). Google ist der Erfinder von Kubernetes, einem Organizer für Anwendungen, die aus vielen Komponenten bestehen. 
 
-
+* **Freundlichere Dokumentation für erstmalige Benutzer:** 
+GCP bietet Schritt-für-Schritt-Beispiele für die Ausführung vieler der häufigsten Aufgaben.
 
 ## Bereitstellung mit Google Cloud:
-
+Für das Deployment mit Google Cloud Platform: 
+  * Docker-Images werden lokal erstellt.
+  * dann in einen Bucket gepusht.
 
 
 
