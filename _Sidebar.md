@@ -17,8 +17,7 @@
   * [Backend](Technologie-Backend)
   * [Bereitstellung](Technologie-Bereitstellung)
   * [Elasticsearch](Technologie-Elasticsearch)
-
-* ### [Systemarchitektur](Systemarchitektur)
+  * [Systemarchitektur](Systemarchitektur)
 
 * ### [Frontend Entwicklung](Frontend-Entwicklung)
   * [Frontend Design](Frontend-System-Design)
