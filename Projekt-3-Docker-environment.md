@@ -12,3 +12,9 @@ Um das System im Hintergrund laufen zu lassen, können die folgenden Befehle ver
 * `docker-compose down` zum Löschen des Systems verwenden
 
 Um die Docker-Images zu aktualisieren, kann `docker-compose pull` ausgeführt werden. Dann sollte das System mit den aktualisierten Images über `docker-compose up -d` neu aufgebaut werden.
+
+| **Service** | **Port** |
+| ------ | ------ |
+| [client](https://github.com/skylervale/CRANACH/tree/master/cranach-timeline-code/client) | 3000 |
+| [server](https://github.com/skylervale/CRANACH/tree/master/cranach-timeline-code/server) | 9000 |
+| [elasticsearch](https://github.com/skylervale/CRANACH/blob/master/cranach-timeline-code/elasticsearch.yml) | 9200 |
