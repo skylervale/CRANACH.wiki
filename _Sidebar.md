@@ -39,7 +39,7 @@
 
 * ### [Roadmap](https://github.com/ramichr/CRANACH/wiki/Roadmap)
 * ### [Dokumentation](https://github.com/ramichr/CRANACH/wiki/Dokumentation-Projekt-III)
-  * [Docker environment](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Docker-environment)
+  * [dockerizing](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Docker-environment)
   * [Deployement](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Deployement)
   * [Unit Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Unit-tests)
   * [Performance Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Proformance-tests)
