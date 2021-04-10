@@ -18,3 +18,8 @@ Eine neue Funktion, die hinzugefügt wurde, ist der Dunkel-/Lichtmodus. Es wurde
 * für den dunklen Modus wurde die rote Farbe auf der Navigationsleiste mit dem dunklen Grau verwendet.
 * für den hellen Modus wurde die blaue Farbe auf der Navigationsleiste mit dem Weiß verwendet.
 
+## Entfernung des Schattens der Timeline-Schaltfläche im dunklen Modus
+
+![](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/shadow-dark-mode.PNG)
+
+Obwohl es im hellen Modus unsichtbar war, erschien im dunklen Modus ein Schatten am Ende der 2 linken und rechten Tasten. Dieser Schatten wurde entfernt.
