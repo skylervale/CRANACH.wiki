@@ -8,12 +8,18 @@ In diesem Abschnitt werden die Verbesserungen an der Benutzeroberfläche des [Cr
 
 ## Landing Page
 
-Diese Seite enthält die Timeline der Gemälde und Grafiken von Lucas Cranach.
+
 ![timeline](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/Timeline.PNG)
 ![gemälde](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/gem%C3%A4lde.PNG)
 
-Die Gemälde wurden nicht in der Timeline angezeigt. Dieser Fehler wurde durch eine fehlende CDA-Quelle verursacht. Und dieses Problem wurde gelöst.
+Diese Seite enthält die Timeline der Gemälde und Grafiken von Lucas Cranach.Die Gemälde wurden nicht in der Timeline angezeigt. Dieser Fehler wurde durch eine fehlende CDA-Quelle verursacht. Und dieses Problem wurde gelöst.
 
+## Dark/Light Modus
+
+![light](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/light.PNG)
+![dark](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/dark.PNG)
+
+Eine neue Funktion, die hinzugefügt wurde, ist der Dunkel-/Lichtmodus.Es wurde eine Schaltfläche auf der rechten oberen Seite hinzugefügt, um zwischen den 2 Moden zu wechseln.
 
 
 
