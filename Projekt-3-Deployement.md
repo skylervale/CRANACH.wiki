@@ -1,4 +1,65 @@
-Für die Bereitstellung unseres Projekts werden wir die [Google Cloud Platform](https://cloud.google.com/) verwenden.
+Für den Einsatz der Website wurden verschiedene Versuche durchgeführt, um zur bestmöglichen Lösung zu kommen.
+
+## Erster Versuch: Heroku Deployment
+Heroku war unsere erste Auswahl für das Deployment, da es zwei Möglichkeiten bietet, mit Docker zu deployen.
+* Mit der Container Registry können Sie Pre-built Docker-Images auf Heroku bereitstellen.
+* Docker-Images können mit heroku.yml für die Bereitstellung auf Heroku erstellt werden.
+
+Elasticsearch wurde in diesem Projekt mit Docker verwendet, was im kostenlosen Plan von Heroku nicht möglich ist.
+
+## Zweiter Versuch: AWS amazon
+Wie bereits erwähnt, war es uns nicht erlaubt, Elasticsearch mit Docker auf Heroku zu verwenden. Daher wollten wir AWS als mögliche Lösung für die Verwendung von Elasticsearch und die Nutzung von Docker auf Heroku nehmen.
+
+AWS bietet Ihnen einen Pay-as-you-go-Ansatz für die Preisgestaltung von über 160 Cloud-Services. Das bedeutet, dass wir nur für die einzelnen Services zahlen, die wir benötigen, solange wir sie nutzen, ohne langfristige Verträge oder komplexe Lizenzierung und ohne zusätzliche Kosten oder Kündigungsgebühren. 
+
+Dieser Versuch, sowohl Heroku als auch AWS zu kombinieren, war jedoch aufgrund eines Sicherheitsproblems zwischen den beiden Diensten unmöglich, das durch ein fehlendes SSL-Zertifikat verursacht wurde.
+
+## Dritter Versuch: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--- Für die Bereitstellung unseres Projekts werden wir die [Google Cloud Platform](https://cloud.google.com/) verwenden.
 
 <p align="center">
 	<kbd>
@@ -33,18 +94,7 @@ Für das Deployment mit Google Cloud Platform:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-<!--- Nach einer Suche auf mehreren Deployment-Plattformen haben wir herausgefunden, dass die meisten von ihnen kostenpflichtig sind.  In diesem Fall haben wir uns für die günstigste unter allen entschieden. 
+Nach einer Suche auf mehreren Deployment-Plattformen haben wir herausgefunden, dass die meisten von ihnen kostenpflichtig sind.  In diesem Fall haben wir uns für die günstigste unter allen entschieden. 
 Wir haben uns für [Amazon web Services](https://aws.amazon.com/de/elasticsearch-service/pricing/) für die Bereitstellung von [ElasticSearch](https://www.elastic.co/de/pricing/) anstelle von Heroku entschieden, da die Abrechnung nach der Anzahl der Anfragen erfolgt, die auf dem Server aufgerufen werden, und nicht nach einer monatlichen Abrechnung auf Heroku.
 <br>
 * **Heroku: für Server und Frontend:** <br>
