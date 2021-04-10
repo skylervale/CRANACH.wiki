@@ -14,7 +14,11 @@ AWS bietet Ihnen einen Pay-as-you-go-Ansatz für die Preisgestaltung von über 1
 
 Dieser Versuch, sowohl Heroku als auch AWS zu kombinieren, war jedoch aufgrund eines Sicherheitsproblems zwischen den beiden Diensten unmöglich, das durch ein fehlendes SSL-Zertifikat verursacht wurde.
 
-## Dritter Versuch: 
+## Dritter Versuch: Google Cloud Plattform
+Nach 2 fehlgeschlagenen Versuchen haben wir versucht, die Google Cloud Platform für die Bereitstellung zu verwenden. Dies war nicht erfolgreich, da der Server ständig neu geladen wurde und elasticserach nicht unterstützt wurde. Abgesehen davon waren die Preise von GCP ein bisschen teuer.
+
+## Letzter Versuch (Lösung): netcup
+Es wurde beschlossen, netcup für das Deployment zu verwenden. netcup unterstützt Docker und Elasticsearch und bietet seine Dienste zu günstigen Preisen an. Der Server kostet 2,69€ pro Monat und wir zahlen alle 6 Monate einen Gesamtbetrag von 16,14€.
 
 
 
