@@ -10,5 +10,10 @@ In diesem Abschnitt werden die Verbesserungen an der Benutzeroberfläche des [Cr
 
 Diese Seite enthält die Timeline der Gemälde und Grafiken von Lucas Cranach.
 ![timeline](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/Timeline.PNG)
+![gemälde](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/gem%C3%A4lde.PNG)
+
+Die Gemälde wurden nicht in der Timeline angezeigt. Dieser Fehler wurde durch eine fehlende CDA-Quelle verursacht. Und dieses Problem wurde gelöst.
+
+
 
 
