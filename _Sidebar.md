@@ -41,10 +41,9 @@
 * ### [Dokumentation](https://github.com/ramichr/CRANACH/wiki/Dokumentation-Projekt-III)
   * [Dockerizing](https://github.com/skylervale/CRANACH/wiki/Projekt-3-Dockerizing)
   * [Deployment](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Deployment)
+  * [UX/UI-Verbesserung](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)
   * [Unit Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Unit-tests)
   * [Performance Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Proformance-tests)
-  * [UX/UI-Verbesserung](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)
-
 
 
 ### _Anhang_
