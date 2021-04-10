@@ -44,7 +44,6 @@
   * [Unit Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Unit-tests)
   * [Performance Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Proformance-tests)
   * [UX/UI-Verbesserung](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)
-  * [Häufige Issues](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Häufige-Issues)
 
 
 
