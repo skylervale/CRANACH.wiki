@@ -2,12 +2,11 @@ Mit höhem Verkehr und großen Datensätze können Performance-Probleme entstehe
 loadtest: ermöglicht das Load-Testing von API Routes mit n Requests.
 Die Ergebnisse der Tests sind dafür entscheidend, ob eine Caching-Ebene nötig ist.
 
-loadtest http://v2202101139598140731.supersrv.de:9000/graphics/timeline -t 20 -c 10 --rps 50
+* **Befehl:** loadtest http://v2202101139598140731.supersrv.de:9000/graphics/timeline -t 20 -c 10 --rps 50
 ![](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/loadtest1.PNG)
 
-
-loadtest http://v2202101139598140731.supersrv.de:9000/graphics/timeline -t 20 -c 10 --rps 60
+* **Befehl:** loadtest http://v2202101139598140731.supersrv.de:9000/graphics/timeline -t 20 -c 10 --rps 60
 ![](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/loadtest2.PNG)
 
-loadtest http://v2202101139598140731.supersrv.de:9000/graphics/timeline -t 20 -c 10 --rps 100
+* **Befehl:** loadtest http://v2202101139598140731.supersrv.de:9000/graphics/timeline -t 20 -c 10 --rps 100
 ![](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/loadtest3.PNG)
