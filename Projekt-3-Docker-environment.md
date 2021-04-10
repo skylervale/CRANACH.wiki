@@ -11,11 +11,8 @@ Um zu starten, muss das `CRANACH`-Repository geklont oder heruntergeladen werden
 | [Elasticsearch](https://github.com/skylervale/CRANACH/blob/master/cranach-timeline-code/elasticsearch.yml) | 9200 |
 
 
-Um das System im Hintergrund laufen zu lassen, können die folgenden Befehle verwendet werden:
-* `docker-compose up -d` zum Erstellen (und Starten) im Hintergrund (-d)
-* `docker-compose stop` zum Stoppen
-* `docker-compose start` zum Starten
-* `docker-compose restart` zum Neustarten
-* `docker-compose down` zum Löschen des Systems verwenden
+Um das System im Hintergrund laufen zu lassen, wurde ein Makefile erstellt, das die Ausführung der folgenden Befehle mit dem Terminal erleichtert:
+* `make start`: um den Befehl "docker-compose up -d --build" auszuführen, der die Container baut und startet.
+* `make stop`: 
+* `make restart`: 
 
-Um die Docker-Images zu aktualisieren, kann `docker-compose pull` ausgeführt werden. Dann sollte das System mit den aktualisierten Images über `docker-compose up -d` neu aufgebaut werden.
