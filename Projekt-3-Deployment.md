@@ -7,6 +7,10 @@ Heroku war unsere erste Auswahl für das Deployment, da es zwei Möglichkeiten b
 
 Elasticsearch wurde in diesem Projekt mit Docker verwendet, was im kostenlosen Plan von Heroku nicht möglich ist.
 
+### Deployment logs
+![Aktivität](https://github.com/skylervale/CRANACH/blob/master/uploads/heroku-build-failed-activity.png)
+![Logs](https://github.com/skylervale/CRANACH/blob/master/uploads/heroku-build-failed.png)
+
 ### Dokumentation
 [Deploying with Docker](https://devcenter.heroku.com/categories/deploying-with-docker)
 
