@@ -20,6 +20,13 @@ AWS bietet Ihnen einen Pay-as-you-go-Ansatz für die Preisgestaltung von über 1
 
 Dieser Versuch, sowohl Heroku als auch AWS zu kombinieren, war jedoch aufgrund eines Sicherheitsproblems zwischen den beiden Diensten unmöglich, das durch ein fehlendes SSL-Zertifikat verursacht wurde.
 
+### Dokumentation
+[Elasticsearch Service](https://aws.amazon.com/fr/elasticsearch-service/)
+[Getting Started](https://aws.amazon.com/fr/elasticsearch-service/getting-started/)
+
+### Serverpreise
+[Preise](https://www.heroku.com/pricing/)
+
 ## Dritter Versuch: Google Cloud Plattform
 Nach 2 fehlgeschlagenen Versuchen haben wir versucht, die Google Cloud Platform für die Bereitstellung zu verwenden. Dies war nicht erfolgreich, da der Server ständig neu geladen wurde und elasticserach nicht unterstützt wurde. Abgesehen davon waren die Preise von GCP ein bisschen teuer.
 
