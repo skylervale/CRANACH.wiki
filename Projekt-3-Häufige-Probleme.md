@@ -1,6 +1,6 @@
 In diesem Abschnitt werden die häufigsten Probleme aufgeführt
 
-## Front-end Probleme (korrigiert)
+## Front-end Probleme (gelöst)
 
 Aufgrund der fehlenden Bilder in der Grakiken-Json-Datei gab das Frontend einen Fehler zurück. Wir haben versucht, das Problem zu beheben, damit die Anwendung auch dann funktioniert, wenn einige Bilder fehlen.
 
