@@ -1,5 +1,5 @@
 * **Testing:** 
-  * Test Api Performance.
+  * Performance Tests.
   * Code Test/Unit Tests 
   * Stabilize Services 
 
