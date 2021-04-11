@@ -13,6 +13,8 @@ Diese Seite enthält die Timeline der Gemälde und Grafiken von Lucas Cranach.Di
 ![light](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/light.PNG)
 ![dark](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/dark.PNG)
 
+Vermeiden Sie die Blendung des Bildschirms: Wenn Sie Ihren Bildschirm in einem dunklen Raum betrachten, kann das helle Licht der Standardanzeigeeinstellungen eine störende Blendung verursachen. Wenn Sie den Dunkelmodus verwenden, wird die Blendung des Bildschirms deutlich reduziert, so dass Sie ihn bequem betrachten können.
+
 Eine neue Funktion, die hinzugefügt wurde, ist der Dunkel-/Lichtmodus. Es wurde eine Schaltfläche auf der rechten oberen Seite hinzugefügt, um zwischen den 2 Moden zu wechseln. Als Verbesserung wurde für jeden Modus eine passende Farbe verwendet: 
 
 * für den dunklen Modus wurde die rote Farbe auf der Navigationsleiste mit dem dunklen Grau verwendet.
