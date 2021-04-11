@@ -5,6 +5,12 @@ Heroku war unsere erste Auswahl für das Deployment, da es zwei Möglichkeiten b
 * Mit der Container Registry können Sie Pre-built Docker-Images auf Heroku bereitstellen.
 * Docker-Images können mit heroku.yml für die Bereitstellung auf Heroku erstellt werden.
 
+### Dokumentation
+[Deploying with Docker](https://devcenter.heroku.com/categories/deploying-with-docker)
+
+### Serverpreise
+[Preise](https://www.heroku.com/pricing)
+
 Elasticsearch wurde in diesem Projekt mit Docker verwendet, was im kostenlosen Plan von Heroku nicht möglich ist.
 
 ## Zweiter Versuch: AWS amazon
