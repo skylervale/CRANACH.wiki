@@ -11,7 +11,7 @@ Die Navigationsleiste besteht aus einem Suchfeld, wobei die Suche auf einem Zeic
 
 ## Suchfilter
 ![](https://github.com/skylervale/CRANACH/blob/master/uploads/UI/search-filter.PNG) <br>
-Der Suchfilter ermöglicht die Sortierung der Ergebnisse nach Jahresbereich, Klassifizierung, Künstlern, Medium, Eigentümern, Standorten und Repositorien, die in Projekt I beschrieben werden.
+Der Suchfilter ermöglicht die Sortierung der Ergebnisse nach Jahresbereich, Klassifizierung, Künstlern, Medium, Eigentümern, Standorten und Repositorien, die in [Projekt II](https://github.com/skylervale/CRANACH/wiki/Suche-Filter) beschrieben werden.
 
 
 ## Ergebnis-Seite
@@ -20,6 +20,6 @@ Durch Klicken auf die Schaltfläche "Kategorien" wählt der Benutzer den Inhalt 
 
 ## Details eines Bildes
 ![](https://github.com/skylervale/CRANACH/blob/master/uploads/UI/details.png) <br>
-
+Diese Seite enthält die detaillierten Informationen zu einer einzelnen Grafik oder einem Gemälde.
 
 
