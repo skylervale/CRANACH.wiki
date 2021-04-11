@@ -5,6 +5,7 @@
 * **[Benutzeroberflächen](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Benutzeroberflächen)**
 * **[UX/UI-Improvements](https://github.com/ramichr/CRANACH/wiki/Projekt-3-UX-UI-Verbesserung)**
 * **[Unit Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Unit-tests)**
+* **[Performance Tests](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Proformance-tests)**
 * **[Häufige Probleme](https://github.com/ramichr/CRANACH/wiki/Projekt-3-Häufige-Probleme)**
 
 
