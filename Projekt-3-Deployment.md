@@ -56,7 +56,11 @@ Es wurde beschlossen, netcup für das Deployment zu verwenden. netcup unterstüt
 ### Serverpreise
 [Preise](https://www.netcup.de/vserver/vps.php)
 
-
+### Deployement-Schritte auf dem Netcup-Server
+1. Das Repository auf dem Server clonen:<br>
+`git clone https://github.com/skylervale/CRANACH.git`
+1. Das Projekt Starten mit dem Command in dem Ordner https://github.com/skylervale/CRANACH/tree/master/cranach-timeline-code <br>
+`make start `
 
 
 
