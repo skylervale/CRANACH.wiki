@@ -34,6 +34,9 @@ Dieser Versuch, sowohl Heroku als auch AWS zu kombinieren, war jedoch aufgrund e
 ## Dritter Versuch: Google Cloud Plattform
 Nach 2 fehlgeschlagenen Versuchen haben wir versucht, die Google Cloud Platform für die Bereitstellung zu verwenden. Dies war nicht erfolgreich, da der Server ständig neu geladen wurde und elasticserach nicht unterstützt wurde. Abgesehen davon waren die Preise von GCP ein bisschen teuer.
 
+## Berichte
+![Google Cloud Reports](https://github.com/skylervale/CRANACH/blob/master/uploads/google-cloud-reports.png)
+
 ### Dokumentation
 [Google Compute Engine](https://console.cloud.google.com/compute)
 [Kubernetes Engine - Hello App](https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app)
