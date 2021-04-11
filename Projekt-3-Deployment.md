@@ -30,10 +30,24 @@ Dieser Versuch, sowohl Heroku als auch AWS zu kombinieren, war jedoch aufgrund e
 ## Dritter Versuch: Google Cloud Plattform
 Nach 2 fehlgeschlagenen Versuchen haben wir versucht, die Google Cloud Platform für die Bereitstellung zu verwenden. Dies war nicht erfolgreich, da der Server ständig neu geladen wurde und elasticserach nicht unterstützt wurde. Abgesehen davon waren die Preise von GCP ein bisschen teuer.
 
+### Dokumentation
+[Google Compute Engine](https://console.cloud.google.com/compute)
+[Kubernetes Engine - Hello App](https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app)
+
+### Serverpreise
+[Preise](https://cloud.google.com/compute/all-pricing)
+
 ## Letzter Versuch (Lösung): netcup
 Es wurde beschlossen, netcup für das Deployment zu verwenden. netcup unterstützt Docker und Elasticsearch und bietet seine Dienste zu günstigen Preisen an. Der Server kostet 2,69€ pro Monat und wir zahlen alle 6 Monate einen Gesamtbetrag von 16,14€.
 
+![Netcup](https://github.com/skylervale/CRANACH/blob/master/uploads/netcup-pricing.png)
 
+### Dokumentation
+[Netcup](https://www.netcup.de/)
+[Forum](https://forum.netcup.de/administration-eines-server-vserver/vserver-server-kvm-server/)
+
+### Serverpreise
+[Preise](https://www.netcup.de/vserver/vps.php)
 
 
 
