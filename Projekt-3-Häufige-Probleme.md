@@ -7,3 +7,9 @@ Aufgrund der fehlenden Bilder in der Grakiken-Json-Datei gab das Frontend einen 
 [**Grafiken JSON File**](https://raw.githubusercontent.com/lucascranach/importer/master/docs/20200819/cda-graphics-v2.real.de.json)
 
 ![React error](https://github.com/skylervale/CRANACH/blob/master/uploads/react-error.png)
+
+## Build Probleme (gelöst)
+
+Dieses Problem wurde durch Aktualisieren und Entfernen des Deprecated Dependencies gelöst.
+
+![Docker compose build error](https://github.com/skylervale/CRANACH/blob/master/uploads/build-error.png)
