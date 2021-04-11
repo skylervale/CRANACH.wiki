@@ -7,6 +7,7 @@ In diesem Abschnitt werden die Verbesserungen an der Benutzeroberfläche des [Cr
 ![gemälde](https://github.com/skylervale/CRANACH/blob/master/uploads/UX-UI%20improvements/gem%C3%A4lde.PNG)
 
 Diese Seite enthält die Timeline der Gemälde und Grafiken von Lucas Cranach.Die Gemälde wurden nicht in der Timeline angezeigt. Dieser Fehler wurde durch eine fehlende CDA-Quelle verursacht. Und dieses Problem wurde gelöst.
+<br>
 Wir haben auch eine Sucheingabe auf der Landing Page hinzugefügt, so dass der Benutzer alles entsprechend dem ausgewählten Timeline-Inhalt suchen kann
 
 ## Dark/Light Modus und UI-Theme-Farben
