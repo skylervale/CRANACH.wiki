@@ -1,1 +1,1 @@
-Copyright © Cranach Digital Archive 2021: Rami Cheikh Rouhou, Maher Mahouachi, Youssef Mestiri.
+2021 © Cranach Digital Archive: Rami Cheikh Rouhou, Maher Mahouachi, Youssef Mestiri.
