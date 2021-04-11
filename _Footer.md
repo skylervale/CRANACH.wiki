@@ -1,0 +1,1 @@
+Copyright © Lucas Cranach Digital Archive 2021.
