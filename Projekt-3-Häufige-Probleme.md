@@ -13,3 +13,4 @@ Aufgrund der fehlenden Bilder in der Grakiken-Json-Datei gab das Frontend einen 
 Dieses Problem wurde durch Aktualisieren und Entfernen des Deprecated Dependencies gelöst.
 
 ![Docker compose build error](https://github.com/skylervale/CRANACH/blob/master/uploads/build-error.png)
+
